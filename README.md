@@ -41,6 +41,8 @@ Original authors are listed above. Formalization contributors and attribution ar
 
 [中文阅读](https://papers.trureturing.org/korzekwa-et-al-2019-three-distinguishability-product-refutation/korzekwa-et-al-2019-three-distinguishability-product-refutation/zh/) · [Read in English](https://papers.trureturing.org/korzekwa-et-al-2019-three-distinguishability-product-refutation/korzekwa-et-al-2019-three-distinguishability-product-refutation/en/)
 
+[Proof contributions · 证明贡献](docs/layer-mathesis/CONTRIBUTE.md) · [Mathesis task pool · 总任务榜](https://mathesis-omega-research.apps.chrono-ai.fun/formalizations?view=list)
+
 [Slides](https://papers.trureturing.org/korzekwa-et-al-2019-three-distinguishability-product-refutation/korzekwa-et-al-2019-three-distinguishability-product-refutation/slides/) ([sources](books/korzekwa-et-al-2019-three-distinguishability-product-refutation/slides/)) · [Videos](https://papers.trureturing.org/korzekwa-et-al-2019-three-distinguishability-product-refutation/korzekwa-et-al-2019-three-distinguishability-product-refutation/films/) ([sources](books/korzekwa-et-al-2019-three-distinguishability-product-refutation/films/))
 
 These are publication routes; available built materials are inventoried in [mathesis-materials.json](https://papers.trureturing.org/korzekwa-et-al-2019-three-distinguishability-product-refutation/mathesis-materials.json).
