@@ -1,6 +1,6 @@
 [site]
 repo = "mathesis-papers/korzekwa-et-al-2019-three-distinguishability-product-refutation"
-base_url = "https://papers.trureturing.org/korzekwa-et-al-2019-three-distinguishability-product-refutation/"
+base_url = "https://papers.trureturing.org/10.5281-zenodo.24406606-counterexamples-to-korzekwa-et-al-2019-section-iii-b-p-6-eq-30-extending/"
 post_build = ["bash", "-c", '''if [ -f docs/layer-mathesis/mathesis ]; then exec bash docs/layer-mathesis/mathesis site; else printf '%s\n' 'Mathesis post-build skipped: layer launcher is absent from repository being built'; fi''']
 languages = ["zh", "en"]
 [site.title]

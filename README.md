@@ -39,15 +39,15 @@ Mathesis aggregates paper targets and existing shared requests in one task pool 
 
 ## Reading and materials
 
-[Paper site](https://papers.trureturing.org/korzekwa-et-al-2019-three-distinguishability-product-refutation/) · [Frozen PDF](paper.pdf) · [Citation](CITATION.cff)
+[Paper site](https://papers.trureturing.org/10.5281-zenodo.24406606-counterexamples-to-korzekwa-et-al-2019-section-iii-b-p-6-eq-30-extending/) · [Frozen PDF](paper.pdf) · [Citation](CITATION.cff)
 
-[中文阅读](https://papers.trureturing.org/korzekwa-et-al-2019-three-distinguishability-product-refutation/korzekwa-et-al-2019-three-distinguishability-product-refutation/zh/) · [Read in English](https://papers.trureturing.org/korzekwa-et-al-2019-three-distinguishability-product-refutation/korzekwa-et-al-2019-three-distinguishability-product-refutation/en/)
+[中文阅读](https://papers.trureturing.org/10.5281-zenodo.24406606-counterexamples-to-korzekwa-et-al-2019-section-iii-b-p-6-eq-30-extending/korzekwa-et-al-2019-three-distinguishability-product-refutation/zh/) · [Read in English](https://papers.trureturing.org/10.5281-zenodo.24406606-counterexamples-to-korzekwa-et-al-2019-section-iii-b-p-6-eq-30-extending/korzekwa-et-al-2019-three-distinguishability-product-refutation/en/)
 
 [Proof contributions · 证明贡献](docs/layer-mathesis/CONTRIBUTE.md) · [Mathesis task pool · 总任务榜](https://mathesis-omega-research.apps.chrono-ai.fun/formalizations?view=list)
 
-[Slides](https://papers.trureturing.org/korzekwa-et-al-2019-three-distinguishability-product-refutation/korzekwa-et-al-2019-three-distinguishability-product-refutation/slides/) ([sources](books/korzekwa-et-al-2019-three-distinguishability-product-refutation/slides/)) · [Videos](https://papers.trureturing.org/korzekwa-et-al-2019-three-distinguishability-product-refutation/korzekwa-et-al-2019-three-distinguishability-product-refutation/films/) ([sources](books/korzekwa-et-al-2019-three-distinguishability-product-refutation/films/))
+[Slides](https://papers.trureturing.org/10.5281-zenodo.24406606-counterexamples-to-korzekwa-et-al-2019-section-iii-b-p-6-eq-30-extending/korzekwa-et-al-2019-three-distinguishability-product-refutation/slides/) ([sources](books/korzekwa-et-al-2019-three-distinguishability-product-refutation/slides/)) · [Videos](https://papers.trureturing.org/10.5281-zenodo.24406606-counterexamples-to-korzekwa-et-al-2019-section-iii-b-p-6-eq-30-extending/korzekwa-et-al-2019-three-distinguishability-product-refutation/films/) ([sources](books/korzekwa-et-al-2019-three-distinguishability-product-refutation/films/))
 
-These are publication routes; available built materials are inventoried in [mathesis-materials.json](https://papers.trureturing.org/korzekwa-et-al-2019-three-distinguishability-product-refutation/mathesis-materials.json).
+These are publication routes; available built materials are inventoried in [mathesis-materials.json](https://papers.trureturing.org/10.5281-zenodo.24406606-counterexamples-to-korzekwa-et-al-2019-section-iii-b-p-6-eq-30-extending/mathesis-materials.json).
 
 ## Book and formalization
 
